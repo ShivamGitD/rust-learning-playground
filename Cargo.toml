@@ -3,4 +3,6 @@ name = "rust-learning-playground"
 version = "0.1.0"
 edition = "2024"
 
+default-run="04_control_flow_practice"
+
 [dependencies]

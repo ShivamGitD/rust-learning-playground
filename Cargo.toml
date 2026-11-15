@@ -3,6 +3,6 @@ name = "rust-learning-playground"
 version = "0.1.0"
 edition = "2024"
 
-default-run="09_enums_practice"
+default-run="12_strings_slicing_explain"
 
 [dependencies]

@@ -3,6 +3,7 @@ name = "rust-learning-playground"
 version = "0.1.0"
 edition = "2024"
 
-default-run="12_strings_slicing_explain"
+default-run="14_hashmaps_advanced_experiment"
 
 [dependencies]
+indexmap = "2.14.2"

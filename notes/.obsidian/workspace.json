@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "12_Strings/README.md",
-                "mode": "preview",
+                "file": "14_Advanced_Hashmaps/README.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -192,8 +192,11 @@
   },
   "active": "3b3504e19026fc18",
   "lastOpenFiles": [
-    "11_vectors/README.md",
+    "13_hashmaps/README.md",
+    "14_Advanced_Hashmaps/README.md",
+    "14_Advanced_Hashmaps",
     "12_Strings/README.md",
+    "11_vectors/README.md",
     "12_Strings",
     "10_modules/README.md",
     "07_slices/README.md",
@@ -218,7 +221,6 @@
     "Data Types.md",
     "02_Data_Types",
     "gemini-scribe/Prompts/Rust-Prompts.md",
-    "01_Variables/Untitled",
     "gemini-scribe/Prompts/example-expert.md"
   ]
 }

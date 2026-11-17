@@ -3,7 +3,7 @@ name = "rust-learning-playground"
 version = "0.1.0"
 edition = "2024"
 
-default-run="14_hashmaps_advanced_experiment"
+default-run="16_error_propagation_practice"
 
 [dependencies]
-indexmap = "2.14.2"
+indexmap = "2.14.2" # needed for 14_hashmap_advanced_experiment.rs

@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "2cb2d99922696dbc",
+        "id": "d306d82483dd8c13",
         "type": "tabs",
         "children": [
           {
-            "id": "3b3504e19026fc18",
+            "id": "d9df83ebc983d10e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "14_Advanced_Hashmaps/README.md",
+                "file": "16_error_propagation/README.md",
                 "mode": "source",
                 "source": false
               },
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "7cbc23cbe1625766",
@@ -189,10 +190,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "3b3504e19026fc18",
+  "active": "d9df83ebc983d10e",
   "lastOpenFiles": [
-    "13_hashmaps/README.md",
+    "15_error_handling/README.md",
+    "16_error_propagation/README.md",
+    "16_error_propagation/Unconfirmed 456455.crdownload",
+    "16_error_propagation/Unconfirmed 289686.crdownload",
+    "16_error_propagation",
+    "15_error_handling/Unconfirmed 780217.crdownload",
+    "15_error_handling",
     "14_Advanced_Hashmaps/README.md",
+    "Untitled.md",
+    "13_hashmaps/README.md",
     "14_Advanced_Hashmaps",
     "12_Strings/README.md",
     "11_vectors/README.md",
@@ -206,19 +215,13 @@
     "06_references/README.md",
     "07_slices",
     "05_Ownership/README.md",
-    "06_references",
-    "Untitled.md",
     "02_Data_Types/README.md",
-    "05_Ownership",
     "01_Variables_and_Mutability/README.md",
     "03_Function/README.md",
     "04_Control_Flow/README.md",
     "01_Variables_and_Mutability/data_types_note.md",
-    "04_Control_Flow",
-    "03_Function",
     "README.md",
     "Data Types.md",
-    "02_Data_Types",
     "gemini-scribe/Prompts/Rust-Prompts.md",
     "gemini-scribe/Prompts/example-expert.md"
   ]

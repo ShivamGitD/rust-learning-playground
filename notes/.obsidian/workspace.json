@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "16_error_propagation/README.md",
+                "file": "18_traits/README.md",
                 "mode": "source",
                 "source": false
               },
@@ -192,8 +192,12 @@
   },
   "active": "d9df83ebc983d10e",
   "lastOpenFiles": [
-    "15_error_handling/README.md",
+    "17_generics/README.md",
+    "18_traits/README.md",
+    "18_traits/Unconfirmed 803121.crdownload",
+    "18_traits",
     "16_error_propagation/README.md",
+    "15_error_handling/README.md",
     "16_error_propagation/Unconfirmed 456455.crdownload",
     "16_error_propagation/Unconfirmed 289686.crdownload",
     "16_error_propagation",
@@ -211,9 +215,7 @@
     "08_structs/README.md",
     "09_enums/README.md",
     "09_enums",
-    "08_structs",
     "06_references/README.md",
-    "07_slices",
     "05_Ownership/README.md",
     "02_Data_Types/README.md",
     "01_Variables_and_Mutability/README.md",

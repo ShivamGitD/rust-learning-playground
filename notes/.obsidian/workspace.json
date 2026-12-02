@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "21_lifetimes/README.md",
+                "file": "22_testing/README.md",
                 "mode": "preview",
                 "source": false
               },
@@ -192,6 +192,8 @@
   },
   "active": "d9df83ebc983d10e",
   "lastOpenFiles": [
+    "21_lifetimes/lifetimes-cheatsheet.md",
+    "21_lifetimes/README.md",
     "file:/home/shadow/dotfiles/manjaro-dev-environment-summary-v5.md",
     "file:/home/shadow/School-App/README.md",
     "19_trait_conditional_impl_blocks/README.md",

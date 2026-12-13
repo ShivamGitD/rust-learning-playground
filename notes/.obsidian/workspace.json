@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "3aee790f52b3d724",
+        "id": "291545c3027ada7d",
         "type": "tabs",
         "children": [
           {
-            "id": "b9d6d9a5d861dbf9",
+            "id": "d64cfdddcf316bb1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "23_minigrep/README.md",
+                "file": "25_iterators/README.md",
                 "mode": "preview",
                 "source": false
               },
@@ -190,10 +190,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "b9d6d9a5d861dbf9",
+  "active": "d64cfdddcf316bb1",
   "lastOpenFiles": [
-    "Building a Command Line Program (minigrep).md",
+    "24_closures/README.md",
+    "25_iterators/README.md",
+    "25_iterators/Unconfirmed 378986.crdownload",
+    "25_iterators",
     "23_minigrep/README.md",
+    "09_enums/README.md",
+    "Building a Command Line Program (minigrep).md",
     "22_testing/README.md",
     "21_lifetimes/lifetimes-cheatsheet.md",
     "21_lifetimes/README.md",
@@ -213,8 +218,6 @@
     "15_error_handling/README.md",
     "16_error_propagation/Unconfirmed 456455.crdownload",
     "16_error_propagation/Unconfirmed 289686.crdownload",
-    "16_error_propagation",
-    "15_error_handling/Unconfirmed 780217.crdownload",
     "14_Advanced_Hashmaps/README.md",
     "Untitled.md",
     "13_hashmaps/README.md",
@@ -223,10 +226,7 @@
     "10_modules/README.md",
     "07_slices/README.md",
     "08_structs/README.md",
-    "09_enums/README.md",
     "06_references/README.md",
-    "05_Ownership/README.md",
-    "02_Data_Types/README.md",
-    "01_Variables_and_Mutability/README.md"
+    "05_Ownership/README.md"
   ]
 }
